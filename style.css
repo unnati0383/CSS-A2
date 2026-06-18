@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    background-size:cover;
+    background-attachment:fixed;
+    font-family:Arial, sans-serif;
+    border: 7px solid yellowgreen;
+}
+
+/* TOP SECTION */
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+    
+}
+
+.box{
+    background:black;
+    color:white;
+    border:7px solid red;
+    border-radius:35px;
+    padding:20px;
+    font-style: italic;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.welcome{
+    flex:1;
+    min-width:280px;
+    max-width:350px;
+    font-size:28px;
+    font-weight:bold;
+    line-height:1.6;
+}
+
+.menu{
+    flex:1;
+    min-width:280px;
+    text-align:center;
+    padding-top:35px;
+}
+
+.contact{
+    flex:1;
+    min-width:280px;
+    text-align:center;
+}
+
+/* MIDDLE SECTION */
+.middle{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:40px;
+    padding-left: 10px;
+    padding-right: 100px;
+}
+
+.offer{
+    width:400px;
+    height:400px;
+    background:#43b3a7;
+    border:8px solid gray;
+    border-radius:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-style:italic;
+    font-weight:bold;
+}
+
+.line1{
+    text-decoration-line: underline;
+}
+
+.offer hr{
+    width:80%;
+    margin:15px 0;
+}
+
+.form-box{
+    border:5px dashed red;
+    padding:20px;
+    width: 500px;
+    text-align:center;
+    padding-right: 70px;
+}
+
+.form-box h2{
+    color:red;
+    margin-bottom:20px;
+}
+
+label{
+    justify-content: center;
+    color: red;
+}
+
+input{
+    width:60%;
+    padding:8px;
+    margin:8px 0;
+}
+
+button{
+    padding:8px 20px;
+}
+
+/* MENU HEADING */
+.heading{
+    width:350px;
+    margin:20px auto;
+    text-align:center;
+    background:black;
+    color:white;
+    border:7px solid red;
+    border-radius:30px;
+    padding:15px;
+    font-size:24px;
+}
+
+/* FOOD CARDS */
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:30px;
+}
+
+.card{
+    flex:1 1 300px;
+    max-width:350px;
+    background:#6ee7f2;
+    border:3px solid green;
+    border-radius:30px;
+    text-align:center;
+    padding:20px;
+}
+
+.card h2{
+    color:navy;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:25px;
+    text-align:left;
+    line-height:1.8;
+}
+
+.details{
+    display: flex;
+    justify-content: center;
+    color: darkblue;
+}
+@media(max-width:768px){
+
+    .welcome,
+    .menu,
+    .contact{
+        max-width:100%;
+    }
+
+    .offer{
+        width:280px;
+        height:280px;
+    }
+
+    .form-box{
+        width:100%;
+    }
+
+    .heading{
+        width:90%;
+    }
+}
